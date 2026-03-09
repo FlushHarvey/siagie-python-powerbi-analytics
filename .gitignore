@@ -1,0 +1,6 @@
+OFICIALES/
+*.pdf
+*.xlsx
+~$*.xlsx
+__pycache__/
+
